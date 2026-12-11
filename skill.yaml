@@ -1,0 +1,5 @@
+name: "weekly-work-summary"
+title: "每周工作总结"
+description: "Turn a student cadre's rough notes about their week into a polished weekly work summary in the formal format student organizations expect."
+category: "Work and knowledge"
+include_in_prompt: false
